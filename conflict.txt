@@ -1,2 +1,3 @@
 writing A in conflict.txt
 writing B in conflict.txt
+writing D in conflict.txt
